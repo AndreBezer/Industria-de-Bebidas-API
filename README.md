@@ -10,8 +10,8 @@ API REST em **Java + Spring Boot** para controle de almoxarifado de uma indústr
 - Matheus Veloso — [@matheusvm10](https://github.com/matheusvm10)
 - Guilherme Gomes — [@Guilherme Gomes](https://github.com/guilherme-gomes-dev)
 - Gustavo Ferreira
-- Caiode
-- Carlos
+- Kayode
+- Carlos Rios
 
 ## 🎯 Sobre o projeto
 
